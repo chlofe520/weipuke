@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>首页 - 合肥浩之克科技有限公司</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- 导航栏 -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <h2>浩之克科技</h2>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html" class="active">首页</a></li>
+                <li><a href="about.html">关于我们</a></li>
+                <li><a href="services.html">服务项目</a></li>
+                <li><a href="contact.html">联系我们</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 主页横幅 -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">合肥浩之克科技有限公司</h1>
+            <p class="hero-subtitle">专业的科技服务提供商，致力于为企业提供创新的技术解决方案</p>
+            <div class="hero-buttons">
+                <a href="about.html" class="btn btn-primary">了解更多</a>
+                <a href="contact.html" class="btn btn-secondary">联系我们</a>
+            </div>
+        </div>
+        <div class="hero-background"></div>
+    </section>
+
+    <!-- 业务板块 -->
+    <section class="business-section">
+        <div class="container">
+            <h2 class="section-title">核心业务</h2>
+            <div class="business-grid">
+                <div class="business-card">
+                    <div class="business-icon">📊</div>
+                    <h3>微谱可</h3>
+                    <p>专业的第三方短信服务平台，为企业提供高效、稳定的短信发送服务</p>
+                    <button class="btn btn-primary" onclick="openInviteModal()">进入业务板块</button>
+                </div>
+                <div class="business-card">
+                    <div class="business-icon">💻</div>
+                    <h3>技术开发</h3>
+                    <p>提供定制化软件开发、系统集成等技术服务</p>
+                </div>
+                <div class="business-card">
+                    <div class="business-icon">☁️</div>
+                    <h3>云服务</h3>
+                    <p>为企业提供云计算、数据存储等云服务解决方案</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 公司优势 -->
+    <section class="features-section">
+        <div class="container">
+            <h2 class="section-title">为什么选择我们</h2>
+            <div class="features-grid">
+                <div class="feature-item">
+                    <div class="feature-icon">⚡</div>
+                    <h3>高效稳定</h3>
+                    <p>日均处理200万+条短信，99.9%服务可用性</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">🔒</div>
+                    <h3>安全可靠</h3>
+                    <p>多重安全保障，数据加密传输，保护客户隐私</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">🎯</div>
+                    <h3>精准服务</h3>
+                    <p>专业的客户服务团队，7×24小时技术支持</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">📈</div>
+                    <h3>持续创新</h3>
+                    <p>不断优化产品功能，紧跟技术发展趋势</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>合肥浩之克科技有限公司</h3>
+                    <p>专业的科技服务提供商</p>
+                </div>
+                <div class="footer-section">
+                    <h4>快速链接</h4>
+                    <ul>
+                        <li><a href="index.html">首页</a></li>
+                        <li><a href="about.html">关于我们</a></li>
+                        <li><a href="services.html">服务项目</a></li>
+                        <li><a href="contact.html">联系我们</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>联系方式</h4>
+                    <p>电话：请填写</p>
+                    <p>邮箱：请填写</p>
+                    <p>地址：合肥市</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 合肥浩之克科技有限公司. 版权所有.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- 邀请码模态框 -->
+    <div id="inviteModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeInviteModal()">&times;</span>
+            <h2>访问微谱可业务板块</h2>
+            <p class="modal-description">请输入公司邀请码以访问微谱可业务板块</p>
+            <form id="inviteForm" onsubmit="validateInviteCode(event)">
+                <div class="form-group">
+                    <label for="inviteCode">邀请码</label>
+                    <input type="text" id="inviteCode" name="inviteCode" placeholder="请输入邀请码" required>
+                </div>
+                <div id="errorMessage" class="error-message"></div>
+                <div class="form-buttons">
+                    <button type="submit" class="btn btn-primary">验证并进入</button>
+                    <button type="button" class="btn btn-secondary" onclick="closeInviteModal()">取消</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
